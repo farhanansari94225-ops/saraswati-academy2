@@ -1,0 +1,15 @@
+{
+  "favorites": [],
+  "language": "हिंदी",
+  "theme": "Light",
+  "default_view": "Grid",
+  "grid_cols": 3,
+  "videos_per_page": "50",
+  "player_size": "Medium (320px)",
+  "autoplay": false,
+  "force_unmute": true,
+  "show_description": true,
+  "thumb_quality": "High",
+  "default_sort": "Newest first",
+  "remember_data": true
+}
